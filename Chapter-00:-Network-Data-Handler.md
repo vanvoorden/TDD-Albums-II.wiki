@@ -372,7 +372,7 @@ extension NetworkDataHandler {
 Command-U. Tests fail. Not only did this new test fail, we can inspect our tests with Xcode and see that this test failed for all one-hundred status codes we tried (`200` to `299`). That’s not good. Let’s go ahead and try to fix that in our production logic. Let’s try something simple.
 
 ```swift
-//  NetworkDataHandlerTests.swift
+//  NetworkDataHandler.swift
 
 extension NetworkDataHandler {
   static func data(
