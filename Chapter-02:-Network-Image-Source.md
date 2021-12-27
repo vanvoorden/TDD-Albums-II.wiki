@@ -171,6 +171,8 @@ Add a new Objective-C file named `NetworkImageSourceTests.m`. Add this file to y
 
 #import <XCTest/XCTest.h>
 
+#import "NetworkImageSource.h"
+
 @interface NetworkImageSourceTestCase : XCTestCase
 
 @end
@@ -188,7 +190,7 @@ Add a new Objective-C file named `NetworkImageSourceTests.m`. Add this file to y
 @end
 ```
 
-Command-U. Our compiler fails. Let’s create the new type we are going to be testing. Add a new Cocoa Touch class named `NetworkImageSource`. This new class will inherit from `NSObject`. This will be an Objective-C class. Add this file to to your `Albums` target and your `AlbumsTests` target. We will choose to add a bridging header (this will be necessary because we will make use of the `NetworkImageSource` type in our Swift code). Xcode should configure the `Albums` target correctly once we choose to add the bridging header. We will also update our `AlbumsTests` target with the path to the same header (`Albums-Bridging-Header.h`). The “Importing Objective-C into Swift” article from Apple documents where to find this build setting.[^2]
+Command-U. Our compiler fails. We haven’t created the new `NetworkImageSource` type (or the new `NetworkImageSource` header file). Add a new Cocoa Touch class named `NetworkImageSource`. This new class will inherit from `NSObject`. This will be an Objective-C class. Add this file to to your `Albums` target and your `AlbumsTests` target. We will choose to add a bridging header (this will be necessary because we will make use of the `NetworkImageSource` type in our Swift code). Xcode should configure the `Albums` target correctly once we choose to add the bridging header. We will also update our `AlbumsTests` target with the path to the same header (`Albums-Bridging-Header.h`). The “Importing Objective-C into Swift” article from Apple documents where to find this build setting.[^2]
 
 Let’s add a new interface with the method we are testing for.
 
