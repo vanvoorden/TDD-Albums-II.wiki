@@ -159,7 +159,7 @@ extension NetworkImageSerializationTestCase {
 Command-U. Our compiler fails. Let’s start with a simple implementation and a custom error type.
 
 ```swift
-//  NetworkImageSerializationTests.swift
+//  NetworkImageSerialization.swift
 
 struct NetworkImageSerialization<ImageSource : NetworkImageSerializationImageSource> {
   static func image(with data: Data) throws -> ImageSource.Image {
